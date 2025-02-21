@@ -1,4 +1,4 @@
-<h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
+![image10](https://github.com/filochard/guayadeque/wiki/image10.png)<h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>File Browser</h3>
 <img src="./images/image2.png" alt="Guayadeque Player File Browser" width="960" height="520">
