@@ -12,13 +12,17 @@
 <br/>
 <p> Guayadeque Album Browser </p>
 <br/>
+<br/>
 
 ![Guayadeque.Screenshot_Treeview](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Treeview.png)
 <br/>
-
+<p> Guayadeque Treeview </p>
+<br/>
+<br/>
 
 ![Guayadeque.Screenshot_Playlists](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Playlists.png)
 <br/>
-
+<p> Guayadeque Playlist </p>
+<br/>
 
 
