@@ -6,7 +6,7 @@
 
 <p> Guayadeque Library </p>
 <br/>
-
+<br/>
 
 ![Guayadeque.Screenshot_Albumbrowser](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Albumbrowser.png)
 <br/>
