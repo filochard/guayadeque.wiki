@@ -1,8 +1,8 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Lyrics</h3>
-<img src="./images/image18.png" height="699" width="758"  alt="Guayadeque Preferences Lyrics">
 
+![image18](https://github.com/filochard/guayadeque/blob/master/images/image18.png)
 <p>You can configure how the lyrics are aligned in the lyrics panel.</p>
 
 <p>Guayadeque allows you to save the lyrics embedded into the audio files and as text files in the folder you select, following the structure Artist/TrackName.lyric.
