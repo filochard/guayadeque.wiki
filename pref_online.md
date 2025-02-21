@@ -1,7 +1,8 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Online</h3>
-<img src="./images/image40.png" height="736" width="742"  alt="Guayadeque Preferences Online">
+
+![image40](https://github.com/filochard/guayadeque/blob/master/images/image40.png)
 
 <p>Here you can specify filters for the online services requests like cover search. This way you can make better search and get the proper results.</p>
 
