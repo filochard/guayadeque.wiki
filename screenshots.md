@@ -1,7 +1,7 @@
 <h2> Screenshots </h2>
 
 <h3>0.6.4</h3>
-<a [Guayadeque.Screenshot_Library /a>
+<p> Guayadeque.Screenshot_Library </p>
 ![Guayadeque.Screenshot_Library](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Library.png)
 <br/>
 
