@@ -1,6 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>File Browser</h3>
+![image10](./image10.png)
 <img src="./images/image2.png" alt="Guayadeque Player File Browser" width="960" height="520">
 
 <p>The file browser gives you a tree view of your music collection. From the context menu you can play, enqueue, or do most of the other things you would from the Library only that  instead of albums you are using folders.You can also rename, move and  delete files or folders or create new ones. At the bottom of the directory the three different icons give you the choice to  toggle  between displaying only recording location, only podcast location, only music directory or the whole file system.</p>
