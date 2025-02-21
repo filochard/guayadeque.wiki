@@ -1,7 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Copy To</h3>
-<img src="./images/image38.png" height="679" width="739"  alt="Guayadeque Preferences 'Copy To'">
+
 ![image38](https://github.com/filochard/guayadeque/blob/master/images/image38.png)
 
 <p>Here you can specify the format of the names you want to use when copying files to portable devices or directories.</p>
