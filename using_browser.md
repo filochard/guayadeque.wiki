@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Album Browser</h3>
-<a href="./image10.png" </a>
+![album browser](./image10.png)
 
 <p>In the Album browser you can explore your music collection using basically the covers of the albums.</p>
 
