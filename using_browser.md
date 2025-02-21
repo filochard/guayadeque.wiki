@@ -2,7 +2,7 @@
 
 <h3>Album Browser</h3>
 
-
+![album brower](https://github.com/filochard/guayadeque/wiki/image10.png)
 <p>In the Album browser you can explore your music collection using basically the covers of the albums.</p>
 
 <p>Clicking the button a magnifying glass opens a filter editor similar to the Dynamic Playlist editor, where you can define what albums you want to see.
