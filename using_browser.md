@@ -1,7 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Album Browser</h3>
-<img src="./image10.png" alt="Guayadeque Player Controls" width="960" height="520">
+<img ./image10.png" alt="Guayadeque Player Controls" width="960" height="520">
 
 <p>In the Album browser you can explore your music collection using basically the covers of the albums.</p>
 
