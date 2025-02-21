@@ -1,8 +1,7 @@
 <h2><a href="./preferences">Guayadeque Preferences</a></h2>
 
 <h3>Commands</h3>
-<img src="./images/image31.png" height="678" width="737"  alt="Guayadeque Preferences Commands">
-
+![image31](https://github.com/filochard/guayadeque/blob/master/images/image31.png)
 <p>Here you can specify the commands you can run related to the music items you have selected. For example the ones that comes by default opens a nautilus browser showing the items you have selected. Open for recording as Audio cd or as Data cd the tracks you have selected, open a terminal in the directory where the tracks are, etc</p>
 
 <p>You can specify all the commands you want. The data you can pass to the commands are:</p>
