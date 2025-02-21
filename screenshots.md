@@ -9,7 +9,8 @@
 
 ![Guayadeque.Screenshot_Albumbrowser](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Albumbrowser.png)
 <br/>
-
+<p> Guayadeque Album Browser </p>
+<br/>
 
 ![Guayadeque.Screenshot_Treeview](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Treeview.png)
 <br/>
