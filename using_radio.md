@@ -16,8 +16,7 @@ To get started you need to update the radio stations by right-clicking over the 
 <p>Note that you can apply labels to the radio stations as you can with your music collection. This bring you all the possibilities you have with your local music but this time with radio stations. You can catalog it by many different aspects using this feature.</p>
 
 
-<p> 2) You can access the <b>tunein</b> radio stations too</p>
-Same procedure as for Shoutcast
+<p> 2) You can access the <b>tunein</b> radio stations too : Same procedure as for Shoutcast</p>
 </b>
 <p> 3) You may choose to add some <b>User Defined</b> stations</p>
 
