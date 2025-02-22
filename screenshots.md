@@ -11,7 +11,7 @@
 <br/>
 
 
-Guayadeque.Screenshot_Albumbrowser.png
+href="Guayadeque.Screenshot_Albumbrowser.png"
 
 <br/>
 <p> Guayadeque Album Browser </p>
