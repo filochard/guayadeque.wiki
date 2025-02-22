@@ -1,7 +1,8 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Player Controls</h3>
-<img src="./images/image14.png" alt="Guayadeque Player Controls" height="178" width="366">
+
+![image14](https://github.com/filochard/guayadeque/blob/master/images/image14.png)
 
 <p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus the <b>Smart Mode</b>, the <b>Crossfader</b> and the <b>Equalizer</b> and the <b>volume</b>. By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon!</p>
 
