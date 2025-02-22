@@ -11,7 +11,7 @@
 <br/>
 
 
-![Guayadeque Screenshot_Albumbrowser](https://github.com/user-attachments/assets/223240b2-8b77-41c3-bfdd-3ce20a432c77)
+![Guayadeque Screenshot_Albumbrowser](Guayadeque.Screenshot_Albumbrowser.png)
 
 <br/>
 <p> Guayadeque Album Browser </p>
