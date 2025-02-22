@@ -3,7 +3,7 @@
 <h3>0.6.4</h3>
 
 
-![Guayadeque Screenshot_Library](https://github.com/user-attachments/assets/2e196f06-0e56-4f59-adc3-971a697a738f)
+![Guayadeque Screenshot_Library](./images/Guayadeque Screenshot_Library.png)
 
 
 <p> Guayadeque Library </p>
