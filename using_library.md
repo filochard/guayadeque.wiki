@@ -1,8 +1,8 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Library</h3>
-<img src="./images/image22.png" alt="Guayadeque Player Library" width="960" height="520">
 
+![image22](https://github.com/filochard/guayadeque/blob/master/images/image22.png)
 
 <p>The Library is the place where you can access all your music collection. This will be organized  according to the  tags applied to the files. The main Library frame is composed of smaller windows that function as filters: Search, Label, Genre, Artist, Album Artist, Composer, Album, Rating, Year and Play Count. You can have as many or as few opened as you like. From any of these windows you can drag-and-drop, double click, or choose a contextual action for the elements selected.</p>
 
