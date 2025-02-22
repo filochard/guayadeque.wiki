@@ -2,7 +2,9 @@
 
 <h3>0.6.4</h3>
 
-![Guayadeque.Screenshot_Library](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Library.png)
+
+![Guayadeque Screenshot_Library](https://github.com/user-attachments/assets/2e196f06-0e56-4f59-adc3-971a697a738f)
+
 
 <p> Guayadeque Library </p>
 <br/>
