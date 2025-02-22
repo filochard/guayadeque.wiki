@@ -18,7 +18,6 @@
   <li><a href="./pref_lyrics">Lyrics</a></li>
   <li><a href="./pref_online">Online</a></li>
   <li><a href="./pref_podcasts">Podcasts</a></li>
-  <li><a href="./pref_jamendo">Jamendo</a></li>
   <li><a href="./pref_magnatune">Magnatune</a></li>
   <li><a href="./pref_links">Links</a></li>
   <li><a href="./pref_commands">Commands</a></li>
