@@ -10,7 +10,9 @@
 <br/>
 <br/>
 
-![Guayadeque.Screenshot_Albumbrowser](https://github.com/filochard/guayadeque/blob/master/images/Guayadeque.Screenshot_Albumbrowser.png)
+
+![Guayadeque Screenshot_Albumbrowser](https://github.com/user-attachments/assets/223240b2-8b77-41c3-bfdd-3ce20a432c77)
+
 <br/>
 <p> Guayadeque Album Browser </p>
 <br/>
