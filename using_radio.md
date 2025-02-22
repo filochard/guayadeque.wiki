@@ -1,7 +1,8 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Radio</h3>
-<img src="./images/image15.png" alt="Guayadeque Player Radio" width="623" height="497">
+
+![image15](https://github.com/filochard/guayadeque/blob/master/images/image15.png)
 
 <p>1) Here is where you can access the <b>Shoutcast</b> radio stations.</p>
 To get started you need to update the radio stations by right-clicking over the Shoutcast entry and selecting ‘<b>Update Radio Stations</b>’. This will populate all the genres with the respective radio stations. You can update a particular genre from its context menu or by simply double clicking it. To add a new Genre you have to right click over the Genre option and select ‘<b>Add Genre</b>’. This will bring up a new window where you can select the genres you want from all the currently available genres.</p>
@@ -19,7 +20,10 @@ To get started you need to update the radio stations by right-clicking over the 
 Same procedure as for Shoutcast
 
 <p> 3) You may choose to add some <b>User Defined</b> stations</p>
-<img src="./images/image44.png" alt="Guayadeque Edit Radio" width="404" height="154">
-<p>This may be useful since some radio stations stopped to accept to be in the Shoutcast or tunein databases</p>
+
+![image44](https://github.com/filochard/guayadeque/blob/master/images/image44.png)
+
+<p>This may be useful since some radio stations stopped to accept to be in the Shoutcast or tunein databases
+theres a RADIOS.md files gives some addresses of French National Radio Stations to add manually</p>
 
 <h3><a href="./using_lastfm">Last.fm</a></h3>
