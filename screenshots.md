@@ -10,7 +10,7 @@
 <br/>
 <br/>
 
-<a> href="./Guayadeque.Screenshot_Albumbrowser.png"</a>
+<a href="./Guayadeque.Screenshot_Albumbrowser.png">Guayadeque.Screenshot_Albumbrowser </a>
 
 <br/>
 <p> Guayadeque Album Browser </p>
