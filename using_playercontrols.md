@@ -20,7 +20,7 @@
 <p>You can rate the current playing track clicking the stars from 0 to 5.</p>
 
 
-<p>The <b>record</b> button will appear between "stop" and <b>Smart Mode</b> buttons only if you have Recording enabled in Preferences and you are listening to a radio station.</p>
+<p>The <b>record</b> button will appear between <b>"stop"</b> and <b>Smart Mode</b> buttons only if you have Recording enabled in Preferences and you are listening to a radio station.</p>
 
 <br>
 <h3><a href="./using_equalizer">Equalizer</a></h3>
