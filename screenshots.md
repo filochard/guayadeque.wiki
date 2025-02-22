@@ -10,7 +10,7 @@
 <br/>
 <br/>
 
-![Guayadeque Screenshot_Albumbrowser](./Guayadeque.Screenshot_Albumbrowser.png)
+![Guayadeque Screenshot_Albumbrowser](./image/Guayadeque.Screenshot_Albumbrowser.png)
 
 <br/>
 <p> Guayadeque Album Browser </p>
