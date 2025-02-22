@@ -4,7 +4,7 @@
 
 ![image28](https://github.com/filochard/guayadeque/blob/master/images/image28.png)
 
-<p>The <b>Now Playing Playlist</b> shows what tracks are going to be played. In the title you can see the current track position and the total number of tracks. You can rearrange the tracks and move a selected one to the desired position by using the green arrows, you can remove a selected track with the "-" button. You can shuffle the list with the "crossed arrows" button. And you can clean the playing list with the yellow brush. You can rate any track by clicking in the rating stars. </p>
+<p>The <b>Now Playing Playlist</b> shows what tracks are going to be played. In the title you can see the current track position and the total number of tracks. You can rearrange the tracks and move a selected one to the desired position by using the **green arrows**, you can remove a selected track with the **"-"** button. You can shuffle the list with the **"crossed arrows"** button. And you can clean the playing list with the **yellow brush**. You can rate any track by clicking in the rating stars. </p>
 <p>If you Right click on it you can see the contextual menu</p> 
 
 ![image35](https://github.com/filochard/guayadeque/blob/master/images/image35.png)
