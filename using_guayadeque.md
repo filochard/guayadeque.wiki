@@ -32,7 +32,6 @@
   <li><a href="./using_browser">Browser</a></li>
   <li><a href="./using_filebrowser">File Browser</a></li>
   <li><a href="./using_podcasts">Podcasts</a></li>
-  <li><a href="./using_jamendo">Jamendo</a></li>
   <li><a href="./using_magnatune">Magnatune</a></li>
   <li><a href="./using_portabledevices">Portable Media Devices</a></li>
   <li><a href="./using_trackeditor">Track Editor</a></li>
