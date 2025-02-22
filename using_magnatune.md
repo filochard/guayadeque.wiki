@@ -1,7 +1,8 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Magnatune</h3>
-<img src="./images/image4.png" alt="Guayadeque Player Magnatune" width="960" height="520">
+
+![image4](https://github.com/filochard/guayadeque/blob/master/images/image4.png)
 
 <p>Guayadeque also offers access to Magnatune’s library.</p>
 <p>You can configure it from the <b>Magnatune</b> section of <b>Preferences</b>. There you can select the genres you are interested in, and set up you account if you have one. You can also specify whether you prefer ogg or mp3 format.</p>
