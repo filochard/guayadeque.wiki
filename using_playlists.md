@@ -1,6 +1,7 @@
 <h2><a href="./using_guayadeque">Using Guayadeque</a></h2>
 
 <h3>Playlists</h3>
+
 ![image16](https://github.com/filochard/guayadeque/blob/master/images/image16.png)
 
 <p>Guayadeque supports the creation of static and dynamic playlists.</p>
