@@ -18,7 +18,7 @@ To get started you need to update the radio stations by right-clicking over the 
 
 <p> 2) You can access the <b>tunein</b> radio stations too</p>
 Same procedure as for Shoutcast
-
+</b>
 <p> 3) You may choose to add some <b>User Defined</b> stations</p>
 
 ![image44](https://github.com/filochard/guayadeque/blob/master/images/image44.png)
