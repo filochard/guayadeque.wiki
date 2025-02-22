@@ -13,8 +13,6 @@
    5. <b>MusicBrainz</b> : The last tab allows you to query musicbrainz .org to correctly identify and tag your music. This is a very easy and convenient way to tag your albums. The next video shows how to use it
 
 <br>
-<object width="480" height="385"><param name="movie" value="http://www.youtube.com/v/Bb3xZprQWpc?fs=1&amp;hl=es_ES"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/Bb3xZprQWpc?fs=1&amp;hl=es_ES" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="480" height="385"></embed></object>
-
 
 <br>
 <h3><a href="./using_coverdownloader">Cover Downloader</a></h3>
