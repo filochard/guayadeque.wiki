@@ -11,7 +11,6 @@
 
 <p>For example in the Last.fm panel you can select the suggest artists or albums and ask for them in Wikipedia, Google, or any other link you have added... Select yourself the options.</p>
 
-
 <h3>How to add your own links</a></h3>
 
 If you want to know how to include your own search engines here is how. As an example we'll use 7digital
