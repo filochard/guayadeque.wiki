@@ -4,7 +4,7 @@
 
 ![image14](./images/image14.png)
 
-<p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus the <b>Smart Mode<b> ![image48](./images/image48.png), the <b>Crossfader</b> and the <b>Equalizer</b> and the <b>volume</b>. By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon!</p>
+<p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus the <b>Smart Mode<b> ![image15](./images/image15.png), the <b>Crossfader</b> and the <b>Equalizer</b> and the <b>volume</b>. By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon!</p>
 
 <p>By default the  <b>Smart Mode</b> is on. </p>
 
