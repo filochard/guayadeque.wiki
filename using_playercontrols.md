@@ -5,8 +5,7 @@
 ![image54](./images/image54.png)
 
 <p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus </p>
-<p> <b>the Smart Mode</b> </p>
-![image48](./images/image48.png) </p>
+<p> The<b>Smart Mode</b> button ![image48](./images/image48.png) </p>
 <p><b>the Crossfader</b>![image49](./images/image49.png) </p>
 <p><b>the Equalizer</b>![image50](./images/image50.png) </p>
 <p><b>the Volume</b>![image51](./images/image51.png) </p>
