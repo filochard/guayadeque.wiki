@@ -6,12 +6,12 @@
 
 <p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus </p>
 <p> <b>the Smart Mode</b> ![image48](./images/image48.png) </p>
-<b>the Crossfader</b>![image49](./images/image49.png) 
-<b>the Equalizer</b>![image50](./images/image50.png)
-<b>the Volume</b>![image51](./images/image51.png)
-<b> the volume slider</b>![image52](./images/image52.png)
-<p>By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon!</p>
-<p>By default the  <b>Smart Mode</b> is on. </p>
+<p><b>the Crossfader</b>![image49](./images/image49.png) </p>
+<p><b>the Equalizer</b>![image50](./images/image50.png) </p>
+<p><b>the Volume</b>![image51](./images/image51.png) </p>
+<p><b> the volume slider</b>![image52](./images/image52.png) </p>
+<p><p>By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon! </p>
+<p><p>By default the  <b>Smart Mode</b> is on. </p>
 
 <p>The <b>Smart Play Mode</b> is a unique and powerful feature:  it populates the <b>Now Playing List</b> with tracks from your library that are similar to the one you are listening and have not been played recently. It uses Last.fm database and its suggestions system. By default it weeds out the last 100 tracks and 20 artists played in an attempt not to be too repetitive.</p>
 
