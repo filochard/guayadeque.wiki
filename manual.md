@@ -18,6 +18,7 @@ You can now download a complete manual in pdf format. Find it <a href="./files/G
   <li><a href="./preferences">Guayadeque Preferences</a>
     <ul>
       <li><a href="./pref_general">General</a></li>
+       <li><a href="./pref_view">View</a></li>
       <li><a href="./pref_library">Library</a></li>
       <li><a href="./pref_playback">Playback</a></li>
       <li><a href="./pref_crossfader">Crossfader</a></li>

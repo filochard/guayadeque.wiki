@@ -2,12 +2,11 @@
 
 <h3>Player Controls</h3>
 
-![image14](./images/image14.png)
+![image54](./images/image54.png)
 
-<p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus the <b>Smart Mode</b> ,the <b>Crossfader</b> and the <b>Equalizer</b> and the <b>volume</b>. By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon!</p>
-
-Smart Mode ![image48](./images/image48.png) <b>Crossfader</b>![image49](./images/image49.png) 
-
+<p>Whatever view you choose you will always see -and be able to use- the player controls. From here you access all the usual functions you could expect: "previous track", "play pause", "next track", "stop"... plus </p>
+<b>the Smart Mode</b> ![image48](./images/image48.png) <b>the Crossfader</b>![image49](./images/image49.png) <b>the Equalizer</b>![image50](./images/image50.png)<b>the Volume</b>![image51](./images/image51.png)<b> the volume slider</b>![image52](./images/image52.png)
+<p>By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon!</p>
 <p>By default the  <b>Smart Mode</b> is on. </p>
 
 <p>The <b>Smart Play Mode</b> is a unique and powerful feature:  it populates the <b>Now Playing List</b> with tracks from your library that are similar to the one you are listening and have not been played recently. It uses Last.fm database and its suggestions system. By default it weeds out the last 100 tracks and 20 artists played in an attempt not to be too repetitive.</p>
@@ -22,7 +21,7 @@ Smart Mode ![image48](./images/image48.png) <b>Crossfader</b>![image49](./images
 <p>You can rate the current playing track clicking the stars from 0 to 5.</p>
 
 
-<p>The <b>record</b> button will appear between <b>"stop"</b> and <b>Smart Mode</b> buttons only if you have Recording enabled in Preferences and you are listening to a radio station.</p>
+The <b>record</b> button ![image55](./images/image55.png) will appear between <b>"stop"</b> and <b>Smart Mode</b> buttons only if you have Recording enabled in Preferences and you are listening to a radio station.
 
 <br>
 <h3><a href="./using_equalizer">Equalizer</a></h3>
