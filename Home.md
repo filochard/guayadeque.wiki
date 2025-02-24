@@ -24,7 +24,7 @@ For a full list of features, please see our <a href="./features">Features Page</
 
 <br>
 <h2> Online Manual </h2>
-The old Guayadeque Music Player manual is available <a href="./manual">here</a>
+The new Guayadeque Music Player manual is available <a href="./manual">here</a>
 
 <h2> Pdf Manual </h2>
 Downloadable manual in pdf format. You can find it here (todo)
