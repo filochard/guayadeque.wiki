@@ -8,7 +8,7 @@
 
 The <b>Smart Mode</b> button ![image48](./images/image48.png)
 
-<p><b>the Crossfader</b>![image49](./images/image49.png) </p>
+The <b> Crossfader</b>![image49](./images/image49.png)
 <p><b>the Equalizer</b>![image50](./images/image50.png) </p>
 <p><b>the Volume</b>![image51](./images/image51.png) </p>
 <p><b> the volume slider</b>![image52](./images/image52.png) </p>
