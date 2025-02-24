@@ -9,7 +9,7 @@
 The <b>Smart Mode</b> button ![image48](./images/image48.png)
 The <b>Crossfader</b> button ![image49](./images/image49.png)
 The <b>Equalizer</b> button ![image50](./images/image50.png)
-The <b>Volume</b> button ![image51](./images/image51.png)
+The <b>Volume</b> button ![image51](./images/image51.png) <br>
 The <b>volume slider</b> ![image52](./images/image52.png)
 <p><p>By they way, a little secret is that you can control the volume by scrolling with your mouse over the volume icon! </p>
 <p><p>By default the  <b>Smart Mode</b> is on. </p>
